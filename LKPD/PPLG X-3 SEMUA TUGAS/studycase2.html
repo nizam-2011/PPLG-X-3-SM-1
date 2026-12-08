@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+    let hari = Number(prompt("Masukkan hari"))   
+        switch (hari){
+            case 1:
+                alert ("Senin")
+                break;
+            case 2:
+                alert ("Selasa")
+                break;
+            case 3:
+                alert ("Rabu")
+                break;
+            case 4:
+                alert ("Kamis")
+                break;
+            case 5:
+                alert ("Jumat")
+                break;
+            case 6:
+                alert ("Sabtu")
+                break;
+            case 7:
+                alert ("Minggu")
+                break;
+            default:
+                alert ("hari tidak valid")
+        }
+    let login = prompt("Masukan Role Anda")
+        switch (login){
+            case "admin":
+                alert ("Dashboard admnin")
+                break;
+            case "guru":
+                alert ("Dashboard guru")
+                break;
+            case "siswa":
+                alert ("Dashboard siswa")
+                break;
+            default:
+                alert ("tidak valid")
+        }
+    let jurusan = prompt("Masukan Jurusan")
+        switch (jurusan){
+            case "PPLG":
+                alert ("Pengembangan Perangkat Lunak Dan Gim")
+                break;
+            case "TJKT":
+                alert ("Teknik Jaringan Komputer dan Telekomunikasi")
+                break;
+            case "DKV":
+                alert ("Desain Komunikasi Visual")
+                break;
+            default: 
+                alert ("Kode Tidak Valid")
+        }
+    let parkir = prompt("Masukan Jenis Kendaraan")
+        switch (parkir){
+            case "Sepeda":
+                alert ("Rp1.000")
+                break;
+            case "Motor":
+                alert ("Rp2.000")
+                break;
+            case "Mobil":
+                alert ("Rp5.000")
+                break;
+            default: 
+                alert ("Kendaraan Tidak Dikenali")
+        }
+
+    let bulan = Number(prompt("Masukan Nomor Bulan"))
+        switch (bulan){
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+            alert("31 hari");
+            break;
+            case 4:
+            case 6:
+            case 9:
+            case 11:
+                alert("30 hari");
+                break;
+            case 2:
+                alert("28 hari");
+                break;
+
+            default:
+                alert("Bulan tidak valid");
+            }   
+        
+    </script>
+</body>
+</html>

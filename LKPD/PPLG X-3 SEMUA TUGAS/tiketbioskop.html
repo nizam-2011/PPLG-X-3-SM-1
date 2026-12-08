@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //switch case1,kode, film dan harga//
+        let namapelanggan = String(prompt("Masukan nama"))
+        let kodefilm = Number(prompt("Masukan Kode film 1.Petualangan Galaksi 2.Misteri Malam 3.Pahlawan Nusantara 4.Dunia fantasi"))
+        let namafilm = 0
+        let hargafilm = 0
+        let studio = 0
+        let biayatambahan = 0
+        let kodestudio = Number(prompt("Masukan Kode studio 1.reguler 2.premium 3.vip"))
+        let metodepembayaran = Number(prompt("masukan Metode Pembayaran 1.E-wallet 2.Transfer 3.Kredit"))
+        let admin = 0
+        let diskontambahan = 0
+        let jumlahtiket = Number(prompt("Beli Berapa Tiket mas?"))
+        let member = String(prompt("Masukan Member GOLD, SILVER, REGULER"))
+        let diskon = 0
+
+        switch (kodefilm){
+            case 1 :
+                namafilm = "Petualangan Galaksi";
+                hargafilm = 35000;
+                break;
+            case 2 :
+                namafilm = "Misteri Malam"
+                hargafilm = 40000;
+                break;
+            case 3:
+                namafilm = "Pahlawan Nusantara"
+                hargafilm = 30000;
+                break;
+            case 4 :
+                namafilm = "Dunia fantasi"
+                hargafilm = 45000;
+                break;
+            default:
+                alert("Kode film tidak ada")
+        }
+
+        //switchcase 2, kode,studio,biaya tambahan
+        switch (kodestudio) {
+            case 1 :
+                studio = "REGULER"
+                biayatambahan = 0;
+                break;
+            case 2:
+                studio = "PREMIUM"
+                biayatambahan = 20000;
+                break;
+            case 3:
+                studio = "VIP"
+                biayatambahan = 40000;
+                break;
+            default:
+                alert("Kode studio tidak ada")
+        }
+
+        //switchcase 3, metode pembayaran//
+        switch (metodepembayaran){
+            case 1 :
+                admin = 1000;
+                break;
+            case 2 :
+                admin = 2500;
+                break;
+            case 3 :
+                admin = 5000;
+                break;
+            default :
+                admin = 0;
+        }
+
+        //hitungtotal harga tiket//
+        let totalhargatiket = jumlahtiket * (hargafilm + biayatambahan)
+
+        //if else member dan jumlah tiket//
+        if (member === "GOLD" && jumlahtiket > 5) {
+            diskon = 0.1;
+        } else if (member === "SILVER") {
+            diskon = 0.1;
+        } else if (member === "REGULER") {
+            diskon = 0.05;
+        } else {
+            diskon = 0;
+        }
+
+        //proses diskon//
+        let totaldiskon = totalhargatiket * diskon;
+        let totalstrukpembayaran = totalhargatiket - totaldiskon;
+
+        //kondisi total diatas 300rb//
+        if (totalstrukpembayaran > 300000) {
+            diskontambahan = 25000
+        }else {
+            diskontambahan = 0
+        }
+
+        //proses admin metode pembayaran + biaya layanan//
+        let biayalayanan = jumlahtiket * 3000
+
+        //proses total akhir pembayaran//
+        let totalstrukakhir = totalstrukpembayaran - diskontambahan + biayalayanan + admin;
+
+        alert(" ===== STRUK PEMESANAN TIKET BIOSKOP WIKRAMA =====" + "\n" +
+             "Nama Pelanggan : " + namapelanggan + "\n" +
+             "Film : " + namafilm + "\n" +
+             "Studio : " + studio + "\n" +
+             "Jumlah Tiket : " + jumlahtiket + "\n" +
+             "Status Member : " + member + "\n" +
+             "Total harga Awal : " + totalhargatiket + "\n" +
+             "Diskon : " + totaldiskon + "\n" +
+             "Diskon Tambahan : " + diskontambahan + "\n" +
+             "Biaya Layanan : " + biayalayanan + "\n" +
+             "Biaya Admin : " + admin + "\n" +
+             "Total Bayar : " + totalstrukakhir + "\n" +
+             "Terima kasih telah memesan tiket di Bioskop WOKRAMA!"
+       )
+
+    </script>
+</style>
+</body>
+</html>

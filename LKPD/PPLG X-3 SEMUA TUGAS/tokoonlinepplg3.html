@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>toko online</title>
+</head>
+<body>
+    <script>
+        //toko online//
+        let member = prompt ("masukan jenis member");
+        let totalbelanja = Number(prompt("masukan total belanja"));
+        let diskon = 0
+        let metodepembayaran = prompt("masukan metode pembayaran");
+        let admin = 0;
+        // if else member//
+        if (member === "gold"){
+            if (totalbelanja >= 300000){
+                diskon = 0.2;
+            } else if (totalbelanja < 300000){
+                diskon = 0.15;
+
+            }
+        }else if (member === "silver"){
+            diskon = 0.1;
+        }else if (member === "reguler"){
+            diskon = 0.05;
+        }else {
+            diskon = 0.05;
+        }
+        let menghitungdiskon = totalbelanja - (totalbelanja * diskon);
+
+        //metode pembayaran//
+        switch (metodepembayaran) {
+            case "E-Walet":
+                admin = 1000;
+                break;
+            case "Transfer":
+                admin = 2500;
+                break;
+            case "Kredit":
+                admin = 5000;
+                break;
+            default:
+                admin = 0
+        }
+        let totalstrukpembayaran = menghitungdiskon + admin;
+        alert("==========Struk Belanja Zafir==========" + "\n" +
+              "Total Awal Belanja: " + totalbelanja + "\n" +
+              " terkena diskon : " + diskon + "\n" +
+              " biaya admin adalah : " + admin + "\n" +
+              " total pembayaran akhir : " + totalstrukpembayaran + "\n" 
+    )
+    </script>
+</body>
+</html>

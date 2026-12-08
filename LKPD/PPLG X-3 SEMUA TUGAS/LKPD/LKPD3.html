@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function hitungHarga() {
+            let berat = Number(document.getElementById("berat").value);
+
+            // Harga jeruk Rp500 per 100 gram
+            let harga = (berat / 100) * 500;
+
+            // Menghitung diskon 5%
+            let diskon = harga * 5 / 100;
+
+            // Menghitung total setelah diskon
+            let totalAkhir = harga - diskon;
+
+            // Menampilkan hasil
+            document.getElementById("total").innerHTML = harga;
+            document.getElementById("diskon").innerHTML = diskon;
+            document.getElementById("akhir").innerHTML = totalAkhir;
+
+//    let bilangan = Number(prompt("masukan bilangan bulat:"))
+//    function hitung (a){
+//     let satuan = a % 10;
+//     let puluhan = Math.floor((a % 100) / 10);
+//     let ratusan = Math.floor((a % 1000) / 100);
+//     let ribuan = Math.floor((a % 10000) / 1000);
+
+//     alert(`
+//     satuan : ${satuan}
+//     puluhan : ${puluhan}
+//     ratusan : ${ratusan}
+//     ribuan : ${ribuan}
+//     `)
+   
+
+
+// function ferenhait (){
+//     let ferenhait = parseFloat(prompt("Masukan suhu dalam fahrenhait:"))
+//     let celcius = (ferenhait - 32) * 5/9
+//     let suhu
+//     if (ferenhait > 300){
+//         suhu = `panas`
+//     }if (ferenhait < 250){
+//         suhu = `Dingin`
+//     }else{
+//         suhu = `Normal`
+//     }
+//     alert(`
+//     hasil convert ferenhait ke celsius
+//     ferenhait : ${ferenhait}
+//     celcius : ${celcius}
+//     suhu : ${suhu}`)
+// }
+// ferenhait()
+
+ }try{
+            hitung(bilangan);
+        }catch(err) {
+            alert("Ada yang salah \n" +  err.name + " " + err.message);
+        } finally {
+            alert("Terimakasih Telah Bertanya Di aplikasi Kami")
+        }
+    
+    </script>
+</body>
+</html>

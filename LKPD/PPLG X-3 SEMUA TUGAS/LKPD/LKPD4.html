@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function nilai (){
+        let PABP = Number(prompt("Masukan nilai PABP:"))
+        let DPK = Number(prompt("Masukan nilai DPK:"))
+        let MTK = Number(prompt("Masukan nilai MTK:"))
+        let ratarata = (PABP + DPK + MTK) / 3
+            if (ratarata >= 80 && ratarata <= 100){
+                alert ("A")
+            }else if (ratarata >=75 && ratarata <80){
+                alert ("B")
+            }else if (ratarata >=65 && ratarata <75){
+                alert ("C")                         
+            }else if (ratarata >=45 && ratarata <65){
+                alert ("D")
+            }else if (ratarata >= 0 && ratarata <45){
+                alert ("E")
+            }else {
+                alert ("K")
+            }
+        } try{
+            nilai();
+        }catch(err) {
+            alert("Ada yang salah \n" +  err.name + " " + err.messeage);
+        } finally {
+            alert("Demikian Nilai Yang Anda Dapatkan Setelah Mengerjakan Ujian")
+        }
+
+    </script>
+</body>
+</html>

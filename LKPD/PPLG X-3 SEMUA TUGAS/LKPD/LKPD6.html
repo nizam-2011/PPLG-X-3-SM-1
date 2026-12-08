@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function total (){
+        // NO1
+        let mtk = Number(prompt("Masukan Nilai MTK"))
+        let indo = Number(prompt("Masukan Nilai B.Indo"))
+        let inggris = Number(prompt("Masukan Nilai B.inggris"))
+        let dpk = Number(prompt("Masukan Nilai DPK"))
+        let agama = Number(prompt("Masukan Nilai Agama"))
+        let kehadiran = Number(prompt("Masukan Persentasi Keharidan"))
+        let total= mtk + indo + inggris + dpk + agama
+        let ratarata = total / 5
+            alert("Nilai Rata Rata Anda :" + ratarata)
+        if(total >= 475 && kehadiran == 100){
+            alert(` Juara Kelas `)
+        }else{
+            alert(`Belum Memenuhi syarat`)
+        }
+        }total()
+
+   //no 2
+        let bilangan = parseInt(prompt("Masukkan bilangan bulat: "));
+        let satuan = bilangan % 10;
+        let puluhan = Math.floor(bilangan / 10) % 10;
+        let ratusan = Math.floor(bilangan / 100) % 10;
+
+        console.log(satuan + " satuan");
+        console.log(puluhan + " puluhan");
+        console.log(ratusan + " ratusan");
+
+        //no 3
+        let fahrenheit = parseFloat(prompt("Masukkan temperatur dalam Fahrenheit: "));
+        let celsius = (fahrenheit - 32) * 5 / 9;
+
+        if (celsius > 300) {
+            console.log("Panas");
+        } else if (celsius < 250) {
+            console.log("Dingin");
+        } else {
+            console.log("Normal");
+        }try{
+            jerukbusuk();
+        }catch(err){
+            alert(err);
+            alert("Ada yang salah bos! \n" + "Error name: " + err.name + "\n")
+        }finally {
+            alert("Terima kasih telah menggunakan layanan kami");
+        }
+
+
+    </script>
+</body>
+</html>

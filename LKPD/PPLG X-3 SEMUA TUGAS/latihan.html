@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     diskon= nama => {
+        let total = 0
+
+        for (let i = 1; i <= 3; i++){
+            let hargaBarang = Number(prompt("Harga Banrang :"));
+            total += hargaBarang
+        }
+        let diskon = total * 0.1;
+        if (total > 100000){
+            let hargasetelahdiskon = total - diskon
+            alert(`Total harga setelah diskon 10% : ${hargasetelahdiskon} ${nama}`)
+            console.log ("Nominal HArga : " + hargasetelahdiskon + " Milik " + nama)
+        }
+     }
+    hargaBarang ("Nizam")
+    </script>
+</body>
+</html>

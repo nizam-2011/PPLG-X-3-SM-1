@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // No 1
+        function gajipokok() {
+        let nama = prompt("Masukkan nama:");
+        let gajipokok = Number(prompt("Masukkan gaji anda:"));
+        let tunjangan = gajipokok * 0.2;
+        let pajak = gajipokok * 0.15;
+        let gajibersih = (gajipokok - pajak) + tunjangan;
+
+        alert ( "==========gaji karyawan==========\n" +
+                "nama karyawan: " + nama + "\n" +
+                "gaji Pokok: " + gajipokok + "\n" +
+                "tunjangan: " + tunjangan + "\n" +
+                "pajak: " + pajak + "\n" +
+                "gaji Bersih karyawan " + gajibersih)
+
+        // no 2
+        // let jam = Number(prompt("Masukkan jam :"));
+        // let menit = Number(prompt("Masukkan menit :"));
+        // let detik = Number(prompt("Masukkan detik :"));
+        // let totaldetik = Number((jam * 3600) + (menit * 60) + detik);
+
+        // alert("Total detik adalah:" + totaldetik);
+
+        // no 3
+        // let jumlahdetik = Number(prompt("Masukkan total detik :"));
+        // let jam = Math.floor(jumlahdetik / 3600);
+        // let sisadetikjam = jumlahdetik % 3600;
+        // let menit = Math.floor(sisadetikjam / 60);
+        // let sisadetikmenit = sisadetikjam % 60;
+        // alert('==========hitung konversi waktu==========\n' +
+        //       'jam: ' + jam + '\n' +
+        //       'menit: ' + menit + '\n' +
+        //       'detik: ' + sisadetikmenit
+        // );
+        }try{
+            gajipokok();
+        }catch(err) {
+            alert("Ada yang salah \n" +  err.name + " " + err.messeage);
+        } finally {
+            alert("Terimakasih Talah Menjadi Karyawan Kami")
+        }
+    
+    </script>
+</body>
+</html>
